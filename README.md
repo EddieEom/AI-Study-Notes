@@ -1,6 +1,18 @@
+<img width="100%" src="https://raw.githubusercontent.com/EddieEom/EddieEom/7623ac8a4d1613e55ea7992ad1c06f1e0c360a4d/assets/projects/notes.svg" alt="AI Study Notes">
+
 # AI Study Notes
 
-인공지능을 공부하며 떠오른 기술적·철학적·사회적 질문과 사고의 변화를 기록하는 개인 연구 노트.
+**AI가 이해한다고 말할 수 있는 조건은 무엇일까? 그 AI가 다음 세대의 AI를 설계한다면 누가 방향을 정할까?**
+
+[01 · 자아와 책임](notes/consciousness-self-and-responsibility.md)　 /　 [02 · 재귀적 자기 개선](notes/recursive-self-improvement-and-civilization.md)
+
+## 노트 펼쳐 보기
+
+[![두 번째 노트의 첫 절에서 연구와 활용 사이의 시차를 구분한 표](docs/images/note.png)](notes/recursive-self-improvement-and-civilization.md)
+
+*두 번째 노트의 첫 절을 로컬에서 렌더링한 화면입니다. 이미지를 누르면 원문으로 이동합니다.*
+
+각 글의 목차에서 관심 있는 질문으로 바로 이동할 수 있습니다. 두 번째 글은 첫 절에서 구분한 시차를 먼저 읽고, 8절의 네 가지 시나리오와 9절의 미해결 질문을 이어 읽으면 각 전망의 전제를 비교하기 쉽습니다.
 
 ## 기록의 목적
 
