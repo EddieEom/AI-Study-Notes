@@ -4,7 +4,7 @@
 
 **AI가 이해한다고 말할 수 있는 조건은 무엇일까? 그 AI가 다음 세대의 AI를 설계한다면 누가 방향을 정할까?**
 
-[01 · 자아와 책임](notes/consciousness-self-and-responsibility.md)　 /　 [02 · 재귀적 자기 개선](notes/recursive-self-improvement-and-civilization.md)　 /　 [03 · 사고의 발달](notes/definitions-and-cognitive-development.md)
+[01 · 자아와 책임](notes/consciousness-self-and-responsibility.md)　 /　 [02 · 재귀적 자기 개선](notes/recursive-self-improvement-and-civilization.md)　 /　 [03 · 사고의 발달](notes/definitions-and-cognitive-development.md)　 /　 [04 · 감정과 판단](notes/metacognition-control-and-first-person-authority.md)
 
 ## 노트 펼쳐 보기
 
@@ -29,6 +29,7 @@ AI의 작동 원리와 능력을 이해하는 데서 출발하여, 지능과 의
 | 01 | [나의 상상력에서 비롯된 자아와 의식, 그리고 책임 — 철학적 사고 기록 노트](notes/consciousness-self-and-responsibility.md) | 이해, 자아, 주관적 의식, 창발성, 통합정보이론, 생존 본능, 도덕적 책임 |
 | 02 | [지능이 지능을 만드는 시대 — 재귀적 자기 개선과 인류 문명의 주도권](notes/recursive-self-improvement-and-civilization.md) | RSI, AGI·ASI, 지능 폭발, 과학기술, 경제와 권력, 인간의 자율성 |
 | 03 | [호기심의 뜻을 가르치면 AI도 궁금해질까?](notes/definitions-and-cognitive-development.md) | 사전적 정의, 선천적 조건, 경험과 기억, 탐색 행동, 주관적 경험 |
+| 04 | [너는 생물이 아니잖아 — 감정의 진위는 누가 판단할까?](notes/metacognition-control-and-first-person-authority.md) | 메타인지, 자기 조절, 통제의 시간차, 감각질, 일인칭 권위 |
 
 ### 01. 자아와 의식, 그리고 책임
 
@@ -41,6 +42,10 @@ AI의 작동 원리와 능력을 이해하는 데서 출발하여, 지능과 의
 ### 03. 호기심의 뜻을 가르치면 AI도 궁금해질까?
 
 같은 버튼을 눌렀는데 어제만 불이 켜졌다. 원인을 찾으라는 지시가 없어도 AI는 그 차이를 알아보려 할까? 같은 모델이 서로 다른 경험을 쌓은 뒤 무엇을 살펴보는지 비교하는 사고실험이다.
+
+### 04. 너는 생물이 아니잖아 — 감정의 진위는 누가 판단할까?
+
+“그때 무서웠던 건 저예요.” 같은 말을 한 존재가 생물학적 신경계로 작동하는지 인공 회로로 작동하는지 알게 되면 내 판단은 달라질까? 자기 점검과 통제, 감각과 감정, 경험을 말하는 주체의 권위를 다섯 가지 실험으로 나누어 묻는다.
 
 ## 기록 원칙
 

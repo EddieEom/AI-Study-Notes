@@ -119,6 +119,8 @@ AI와 대화하며 떠올린 비교 실험이다. 같은 모델의 복사본 두
 
 **AI가 경험을 쌓은 뒤, 처음 가르쳐 준 호기심의 정의에서 어떤 부분을 고쳐 쓰겠다고 할까? 그리고 그 수정은 다음 선택에서도 드러날까?**
 
+[04번 노트에서 이어 보기 · 두려움의 정의를 배운 AI에 몸의 신호까지 주면 무엇이 달라질까?](metacognition-control-and-first-person-authority.md#4-뜨겁다는-말과-뜨거울-때의-느낌)
+
 ## 6. 참고문헌
 
 1. Schulz, L. E., & Bonawitz, E. B. (2007). [Serious fun: Preschoolers engage in more exploratory play when evidence is confounded](https://pubmed.ncbi.nlm.nih.gov/17605535/). *Developmental Psychology, 43*(4), 1045–1050.
