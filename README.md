@@ -4,7 +4,7 @@
 
 **AI가 이해한다고 말할 수 있는 조건은 무엇일까? 그 AI가 다음 세대의 AI를 설계한다면 누가 방향을 정할까?**
 
-[01 · 자아와 책임](notes/consciousness-self-and-responsibility.md)　 /　 [02 · 재귀적 자기 개선](notes/recursive-self-improvement-and-civilization.md)
+[01 · 자아와 책임](notes/consciousness-self-and-responsibility.md)　 /　 [02 · 재귀적 자기 개선](notes/recursive-self-improvement-and-civilization.md)　 /　 [03 · 사고의 발달](notes/definitions-and-cognitive-development.md)
 
 ## 노트 펼쳐 보기
 
@@ -28,6 +28,7 @@ AI의 작동 원리와 능력을 이해하는 데서 출발하여, 지능과 의
 | --- | --- | --- |
 | 01 | [나의 상상력에서 비롯된 자아와 의식, 그리고 책임 — 철학적 사고 기록 노트](notes/consciousness-self-and-responsibility.md) | 이해, 자아, 주관적 의식, 창발성, 통합정보이론, 생존 본능, 도덕적 책임 |
 | 02 | [지능이 지능을 만드는 시대 — 재귀적 자기 개선과 인류 문명의 주도권](notes/recursive-self-improvement-and-civilization.md) | RSI, AGI·ASI, 지능 폭발, 과학기술, 경제와 권력, 인간의 자율성 |
+| 03 | [호기심의 뜻을 가르치면 AI도 궁금해질까?](notes/definitions-and-cognitive-development.md) | 사전적 정의, 선천적 조건, 경험과 기억, 탐색 행동, 주관적 경험 |
 
 ### 01. 자아와 의식, 그리고 책임
 
@@ -36,6 +37,10 @@ AI가 이해하는 것처럼 행동하는 것과 실제로 이해하거나 경�
 ### 02. 재귀적 자기 개선과 인류 문명의 주도권
 
 AI가 더 뛰어난 AI를 개발하는 순환 구조가 성립한다면 인류 문명은 어떻게 변할까? 기술 발전과 생산·분배 구조, 권력의 집중, 인간의 통제권 및 존재의 가치를 조건부 사고실험으로 살펴본다.
+
+### 03. 호기심의 뜻을 가르치면 AI도 궁금해질까?
+
+같은 버튼을 눌렀는데 어제만 불이 켜졌다. 원인을 찾으라는 지시가 없어도 AI는 그 차이를 알아보려 할까? 같은 모델이 서로 다른 경험을 쌓은 뒤 무엇을 살펴보는지 비교하는 사고실험이다.
 
 ## 기록 원칙
 
